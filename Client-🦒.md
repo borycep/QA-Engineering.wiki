@@ -11,6 +11,7 @@ Flow ended up being 436 words of text, and I needed a flow diagram. So, I asked 
 
 And here it is!
 
+```mermaid
 flowchart TB
 
 %% ---------------------------------------------------------
