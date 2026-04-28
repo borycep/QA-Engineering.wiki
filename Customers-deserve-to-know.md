@@ -9,9 +9,13 @@ Then, I'd be back to helping other customers, and sometimes after a few weeks, m
 Again, more time would go by, and I was busy helping other customers. Every once in a while, I had the chance to represent customers in escalation meetings with the development team. Sometimes they'd pick up the bug and fix it. Other times, though, it wouldn't make the cut, usually because there wasn't a strong enough business case to dedicate development hours to fix it. 
 
 Sometimes, I'd scratch my head, and say to myself:
-"It shouldn't be so hard to fix a bug" and "Why are customers left in the dark and not updated whenever an issue they reported is worked on internally?"
+"I know this is a large company, with a mature product, huge customer base, and revenue at stake. So sometimes the overhead and/or risk outweighs the benefit. But at the same time..."
+"It shouldn't be so hard to fix a bug!!" and 
+"Why are customers left in the dark and not updated whenever an issue they reported is worked on internally???"
 
-So, what if a company was structured around quality from the beginning? What if taking customer feedback, sorting it, investigating it, and resolving bugs were just part of the company process, without bureaucracy getting in the way?
+I did the best I could with the time, resources, and authority allocated me. But, I also wondered:
+
+"What if a company was structured around quality from the beginning? What if taking customer feedback, sorting it, investigating it, and resolving bugs were just part of the company process, without bureaucracy getting in the way?"
 
 This is how I imagined it for one client: 
 
