@@ -6,7 +6,7 @@ More often than not, these tickets were confirmed as bugs, and placed in the dev
 
 Then, I'd be back to helping other customers, and sometimes after a few weeks, months, or years, the same issue would come up for another customer, and I'd locate the existing ticket, and see that nothing had changed on it since it was logged. Our process was to add a note that it was reported again, this time by customer at [Company name]. This served to "remind" the development team that this bug was still reproducible, and to suggest that effort be provided to fix it.
 
-Again, more time would go by, and I was busy helping other customers. Every once in a while, I had the chance to represent customers in escalation meetings with the development team. Sometimes they'd pick up the bug and fix it. Other times, it wouldn't make the cut, usually because there wasn't a strong enough business case to dedicate development hours to fix it. 
+Again, more time would go by, and I was busy helping other customers. Every once in a while, I had the chance to represent customers in escalation meetings with the development team. Sometimes they'd pick up the bug and fix it. Other times, though, it wouldn't make the cut, usually because there wasn't a strong enough business case to dedicate development hours to fix it. 
 
 Sometimes, I'd scratch my head, and say to myself:
 "It shouldn't be so hard to fix a bug" and "Why are customers left in the dark and not updated whenever an issue they reported is worked on internally?"
