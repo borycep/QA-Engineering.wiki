@@ -1,15 +1,19 @@
-I brought on a client that needed QA Engineering services to identify & resolve bugs to make a web app ready to sell to users.
+Once upon a time, I worked at a large software company. I talked with hundreds of customers. I satisfactorily closed thousands of cases; some quite complex and time-consuming. 
 
-Problem reports flow in through user feedback.
+Sometimes, a reported issue was narrowed down to a software flaw, something commonly known as a bug. Part of my job was to log these reports with enough detail for a QA Engineer to interpret and confirm.
 
-Client agreed that a tracking system needed to be implemented to be able to handle the large amount of issues in the app. So, I went to work:
-First, I put together an outline for formatting each problem report (original text, steps to repro, etc.). 
-Then, I started listing out the possible statuses that a problem report can have (I came up with 11). 
-Then I wrote the logic to define the flow, starting with receiving a Problem Report, and ending in its resolution (via happy and alternate paths). 
+More often than not, these tickets were confirmed as bugs, and added to the development team's backlog.
 
-Flow ended up being 436 words of text, and I needed a flow diagram. So, I asked Copilot to convert this into a visual diagram. Copilot identified three roles in the process (Tester / Customer / System) and suggested an option with swimlanes, which I opted for.
+Usually, I'd be busy helping other customers, and sometimes the same issue would come up for another customer, and I'd look up the ticket, and see that nothing had changed on it since it was logged. Our process was to add a note that it was reported again, this time by customer [Company name]. 
 
-And here it is!
+Sometimes months and even years would go by. Every once in a while, I had the chance to represent customers in escalation meetings with the development team. Sometimes they'd pick up the bug and fix it. Other times, it wouldn't make the cut, usually because there wasn't a strong enough business case to dedicate development hours to fix it. 
+
+Sometimes, I'd scratch my head, and say to myself:
+"It shouldn't be so hard to fix a bug"
+
+So, what if a company was structured around quality from the beginning? What if taking customer feedback, sorting it, investigating it, and resolving bugs were just part of the company process, without bureaucracy getting in the way?
+
+This is how I imagined it for one client: 
 
 ```mermaid
 flowchart TB
