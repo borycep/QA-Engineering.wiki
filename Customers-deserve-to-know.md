@@ -1,4 +1,4 @@
-Once upon a time, I worked at a large software company. I talked with hundreds of customers. I satisfactorily closed thousands of cases; some quite complex and time-consuming. 
+Once upon a time, I worked at a large software company. I talked with hundreds of customers. I satisfactorily closed thousands of technical support cases; some quite complex and time-consuming. 
 
 Sometimes, a reported issue was narrowed down to a software flaw, something commonly known as a bug. Part of my job was to log these reports with enough detail for a QA Engineer to interpret and confirm.
 
