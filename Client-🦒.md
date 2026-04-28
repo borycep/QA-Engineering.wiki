@@ -28,7 +28,7 @@ subgraph SYSTEM["System"]
 
     InfoRequestDialog["Info Request Dialog<br>Actions: Send / Don’t Send / Cancel"]
 
-    EmailSent["Customer Notification Email Sent<br>Includes original text, fix notice,<br>optional comments<br>Buttons: Yes / No"]
+    EmailSent["Customer Notification Email Sent<br>Includes original text, fix notice,<br>optional comments"]
 
     NoResponseFollowUp["No Response in 5 Days → Follow‑up Email"]
     ClosedNoResponse["Closed – No Response"]
