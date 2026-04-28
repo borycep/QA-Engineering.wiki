@@ -4,7 +4,7 @@ Sometimes, a reported issue was narrowed down to a software flaw, something comm
 
 More often than not, these tickets were confirmed as bugs, and placed in the development team's backlog.
 
-Usually, I'd be busy helping other customers, and sometimes the same issue would come up for another customer, and I'd locate the existing ticket, and see that nothing had changed on it since it was logged. Our process was to add a note that it was reported again, this time by customer [Company name]. This served to "remind" the development team that this bug was still reproducible, and to suggest that effort be provided to fix it.
+Then, I'd be back to helping other customers, and sometimes the same issue would come up for another customer, and I'd locate the existing ticket, and see that nothing had changed on it since it was logged. Our process was to add a note that it was reported again, this time by customer [Company name]. This served to "remind" the development team that this bug was still reproducible, and to suggest that effort be provided to fix it.
 
 Sometimes months and even years would go by. Every once in a while, I had the chance to represent customers in escalation meetings with the development team. Sometimes they'd pick up the bug and fix it. Other times, it wouldn't make the cut, usually because there wasn't a strong enough business case to dedicate development hours to fix it. 
 
