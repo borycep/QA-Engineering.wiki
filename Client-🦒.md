@@ -71,8 +71,13 @@ style TESTER fill:#d9eaff,stroke:#4a90e2,stroke-width:1px
 subgraph CUSTOMER["Customer"]
     direction TB
 
-    CustomerYes["Customer Clicks:<br>“Yes, it’s fixed!”"]
-    CustomerNo["Customer Clicks:<br>“No, the issue remains”<br>Opens page to add comment + submit"]
+    %% Force vertical stacking
+    subgraph CUSTOMER_RESPONSES[" "]
+        direction TB
+        CustomerYes["Customer Clicks:<br>“Yes, it’s fixed!”"]
+        CustomerNo["Customer Clicks:<br>“No, the issue remains”<br>Opens page to add comment + submit"]
+    end
+
 end
 style CUSTOMER fill:#fff7cc,stroke:#d4b100,stroke-width:1px
 
