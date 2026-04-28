@@ -9,7 +9,7 @@ Then, I'd be back to helping other customers, and sometimes after a few weeks, m
 Again, more time would go by, and I was busy helping other customers. Every once in a while, I had the chance to represent customers in escalation meetings with the development team. Sometimes they'd pick up the bug and fix it. Other times, though, it wouldn't make the cut, usually because there wasn't a strong enough business case to dedicate development hours to fix it. 
 
 Sometimes, I'd scratch my head, and think to myself:
-"I know this is a large company, with a mature product, huge customer base, and revenue at stake. So sometimes the overhead and/or risk outweighs the benefit. And developers have a pretty full calendar with feature development, tech debt, documentation, and the like. But at the same time..."
+"I know this is a large company, with a mature product, huge customer base, and revenue at stake. So, sometimes the overhead and/or risk outweighs the benefit. And developers have a pretty full calendar with feature development, tech debt, documentation, and the like. But at the same time..."
 "It shouldn't be so hard to fix a bug!!" and 
 "Why are customers left in the dark and not updated whenever an issue they reported is worked on internally???"
 
