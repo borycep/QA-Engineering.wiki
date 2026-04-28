@@ -31,7 +31,7 @@ subgraph SYSTEM["System"]
     EmailSent["Customer Notification Email Sent<br>Includes original text, fix notice,<br>optional comments"]
 
     NoResponseFollowUp["No Response in 5 Days → Follow‑up Email"]
-    ClosedNoResponse["Closed – No Response"]
+    ClosedNoResponse["Another 5 Days elapses<br>Closed – No Response"]
 end
 style SYSTEM fill:#e5e5e5,stroke:#999,stroke-width:1px
 
