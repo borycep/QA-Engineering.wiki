@@ -22,7 +22,7 @@ classDef invisible fill:none,stroke:none;
 subgraph SYSTEM["System"]
     direction TB
 
-    FeedbackReceived["Feedback Received<br>Context + App State Captured<br>Feedback Created → Can Convert to PR"]
+    FeedbackReceived["Feedback Received<br>Context + App State Captured<br>Feedback Created → Available for conversion to PR"]
     PRCreated["PR Created (Open)<br>Added to Queue<br>Admin Email Alert (Opt‑in default ON)"]
 
     ReporterAutoEmail["Auto Email to Reporter:<br>“Thanks for your report… we are investigating.”"]
