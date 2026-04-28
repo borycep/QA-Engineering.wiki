@@ -1,15 +1,15 @@
 Once upon a time, I worked at a large software company. I talked with hundreds of customers. I satisfactorily closed thousands of technical support cases; some quite complex and time-consuming. 
 
-Sometimes, a reported issue was narrowed down to a software flaw, something commonly known as a bug. Part of my job was to log these reports with enough detail for a QA Engineer to interpret and confirm.
+Sometimes, a reported issue was narrowed down to a software flaw, something commonly known as a bug. Part of my job was to log these reports with enough detail for a QA Engineer to interpret and confirm internally. 
 
 More often than not, these tickets were confirmed as bugs, and added to the development team's backlog.
 
-Usually, I'd be busy helping other customers, and sometimes the same issue would come up for another customer, and I'd look up the ticket, and see that nothing had changed on it since it was logged. Our process was to add a note that it was reported again, this time by customer [Company name]. 
+Usually, I'd be busy helping other customers, and sometimes the same issue would come up for another customer, and I'd look up the ticket, and see that nothing had changed on it since it was logged. Our process was to add a note that it was reported again, this time by customer [Company name]. This served to "remind" the development team that this bug was still reproducible, and to suggest that effort be provided to fix it.
 
 Sometimes months and even years would go by. Every once in a while, I had the chance to represent customers in escalation meetings with the development team. Sometimes they'd pick up the bug and fix it. Other times, it wouldn't make the cut, usually because there wasn't a strong enough business case to dedicate development hours to fix it. 
 
 Sometimes, I'd scratch my head, and say to myself:
-"It shouldn't be so hard to fix a bug"
+"It shouldn't be so hard to fix a bug" and "Why are customers left in the dark and not updated whenever an issue they reported is worked on internally?"
 
 So, what if a company was structured around quality from the beginning? What if taking customer feedback, sorting it, investigating it, and resolving bugs were just part of the company process, without bureaucracy getting in the way?
 
