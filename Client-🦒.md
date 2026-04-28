@@ -19,27 +19,43 @@ flowchart TB
 %% ---------------------------------------------------------
 subgraph SYSTEM["System"]
     direction TB
-    FeedbackReceived["Feedback Received<br>PR Created (Open)<br>Admin Email Alert"]
-    EmailSent["Customer Email Sent<br>Includes original text, fix notice,<br>optional comments<br>Buttons: Yes / No"]
-    NoResponseFollowUp["No Response in 5 Days → Follow-up Email"]
+
+    FeedbackReceived["Feedback Received<br>Context + App State Captured<br>Feedback Created → Can Convert to PR"]
+    PRCreated["PR Created (Open)<br>Added to Queue<br>Admin Email Alert (Opt‑in default ON)"]
+
+    ReporterAutoEmail["Auto Email to Reporter:<br>“Thanks for your report… we are investigating.”"]
+    EmailLogged["PR Note Added:<br>Email Sent + Timestamp"]
+
+    InfoRequestDialog["Info Request Dialog<br>Actions: Send / Don’t Send / Cancel"]
+
+    EmailSent["Customer Notification Email Sent<br>Includes original text, fix notice,<br>optional comments<br>Buttons: Yes / No"]
+
+    NoResponseFollowUp["No Response in 5 Days → Follow‑up Email"]
     ClosedNoResponse["Closed – No Response"]
 end
 style SYSTEM fill:#e5e5e5,stroke:#999,stroke-width:1px
+
 
 %% ---------------------------------------------------------
 %% TESTER SWIMLANE (Blue)
 %% ---------------------------------------------------------
 subgraph TESTER["Tester"]
     direction TB
-    TesterTakesPR["Tester Takes PR<br>Assigns User<br>Expected vs Actual<br>Attempts to Reproduce"]
+
+    TesterTakesPR["Tester Takes PR<br>Makes sense of info<br>Corrects editable fields<br>Assigns PR to a user"]
+
+    TryRepro["Tester Attempts to Reproduce Issue"]
 
     NotRepro["Not Reproducible"]
-    InfoRequested["Status: Can't Repro – Info Requested<br>Request more info"]
-    InfoReceived["Status: Info Received<br>Try to Reproduce Again"]
+    CantReproStatus["Status: Can't Repro – Info Requested"]
+
+    InfoReceived["Status: Info Received<br>Tester can set this anytime<br>(WhatsApp, email, call, etc.)"]
+    TryReproAgain["Try to Reproduce Again"]
 
     Repro["Reproducible"]
-    WIPFix["WIP Fix<br>Tester works on fix"]
-    FixConfirmedInternal["Fix Confirmed Internally<br>Manual testing"]
+    WIPFix["Status: WIP Fix<br>Tester works on fix (often via Replit prompt)"]
+
+    FixConfirmedInternal["Fix Confirmed Internally<br>Manual testing + iteration"]
     FixPublished["Fix Published to PROD"]
     FixConfirmedExternal["Fix Confirmed Externally<br>Verified on PROD"]
 
@@ -48,29 +64,41 @@ subgraph TESTER["Tester"]
 end
 style TESTER fill:#d9eaff,stroke:#4a90e2,stroke-width:1px
 
+
 %% ---------------------------------------------------------
 %% CUSTOMER SWIMLANE (Yellow)
 %% ---------------------------------------------------------
 subgraph CUSTOMER["Customer"]
     direction TB
-    CustomerYes["Customer Clicks:<br>“Yes, it's fixed!”"]
+
+    CustomerYes["Customer Clicks:<br>“Yes, it’s fixed!”"]
+    CustomerNo["Customer Clicks:<br>“No, the issue remains”<br>Opens page to add comment + submit"]
 end
 style CUSTOMER fill:#fff7cc,stroke:#d4b100,stroke-width:1px
+
 
 %% ---------------------------------------------------------
 %% FLOW CONNECTIONS
 %% ---------------------------------------------------------
-FeedbackReceived --> TesterTakesPR
 
-TesterTakesPR --> NotRepro
-TesterTakesPR --> Repro
+FeedbackReceived --> PRCreated
+PRCreated --> TesterTakesPR
+
+TesterTakesPR --> ReporterAutoEmail
+ReporterAutoEmail --> EmailLogged
+
+TesterTakesPR --> TryRepro
 
 %% Not reproducible path
-NotRepro --> InfoRequested
-InfoRequested --> InfoReceived
-InfoReceived --> TesterTakesPR
+TryRepro --> NotRepro
+NotRepro --> CantReproStatus
+CantReproStatus --> InfoRequestDialog
+InfoRequestDialog --> InfoReceived
+InfoReceived --> TryReproAgain
+TryReproAgain --> TryRepro
 
 %% Reproducible path
+TryRepro --> Repro
 Repro --> WIPFix
 WIPFix --> FixConfirmedInternal
 FixConfirmedInternal --> FixPublished
@@ -85,3 +113,6 @@ NoResponseFollowUp --> ClosedNoResponse
 
 EmailSent --> CustomerYes
 CustomerYes --> ClosedConfirmed
+
+EmailSent --> CustomerNo
+CustomerNo --> CantReproStatus
