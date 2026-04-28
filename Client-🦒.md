@@ -14,6 +14,8 @@ And here it is!
 ```mermaid
 flowchart TB
 
+classDef invisible fill:none,stroke:none;
+
 %% ---------------------------------------------------------
 %% SYSTEM SWIMLANE (Gray)
 %% ---------------------------------------------------------
@@ -71,10 +73,13 @@ style TESTER fill:#d9eaff,stroke:#4a90e2,stroke-width:1px
 subgraph CUSTOMER["Customer"]
     direction TB
 
-    %% Force vertical stacking
     subgraph CUSTOMER_RESPONSES[" "]
         direction TB
+
         CustomerYes["Customer Clicks:<br>“Yes, it’s fixed!”"]
+
+        Spacer1[" "]:::invisible
+
         CustomerNo["Customer Clicks:<br>“No, the issue remains”<br>Opens page to add comment + submit"]
     end
 
