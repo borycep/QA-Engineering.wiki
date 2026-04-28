@@ -51,7 +51,7 @@ subgraph TESTER["Tester"]
     NotRepro["Not Reproducible"]
     CantReproStatus["Status: Can't Repro – Info Requested"]
 
-    InfoReceived["Status: Info Received<br>Tester can set this anytime<br>(WhatsApp, email, call, etc.)"]
+    InfoReceived["Status: Info Received<br>Automatically changed when reply received.<br>Tester also has the option to change manually."]
     TryReproAgain["Try to Reproduce Again"]
 
     Repro["Reproducible"]
