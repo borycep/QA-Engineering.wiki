@@ -53,7 +53,7 @@ subgraph TESTER["Tester"]
     TryReproAgain["Try to Reproduce Again"]
 
     Repro["Reproducible"]
-    WIPFix["Status: WIP Fix<br>Tester works on fix (often via Replit prompt)"]
+    WIPFix["Status: WIP Fix<br>Tester works on fix"]
 
     FixConfirmedInternal["Fix Confirmed Internally<br>Manual testing + iteration"]
     FixPublished["Fix Published to PROD"]
