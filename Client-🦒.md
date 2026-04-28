@@ -26,7 +26,7 @@ subgraph SYSTEM["System"]
     ReporterAutoEmail["Auto Email to Reporter:<br>“Thanks for your report… we are investigating.”"]
     EmailLogged["PR Note Added:<br>Email Sent + Timestamp"]
 
-    InfoRequestDialog["Info Request Dialog<br>Actions: Send / Don’t Send / Cancel"]
+    InfoRequestDialog["Info Request Dialog<br>Actions: Send / Don’t Send"]
 
     EmailSent["Customer Notification Email Sent<br>Includes original text, fix notice,<br>optional comments"]
 
