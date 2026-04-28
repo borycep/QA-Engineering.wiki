@@ -1,8 +1,8 @@
 Once upon a time, I worked at a large software company. Over a more than five year span, I talked with hundreds of customers. I satisfactorily closed thousands of technical support cases; some quite complex and time-consuming. 
 
-Sometimes, a reported issue was narrowed down to a software flaw, something commonly known as a bug. Part of my job was to log these reports with enough detail for a QA Engineer to interpret and confirm internally. 
+Sometimes, a reported issue was narrowed down to a software flaw, something commonly known as a bug. Part of my job was to log these reports with enough detail for a QA Engineer to interpret and confirm internally... 
 
-More often than not, these tickets were confirmed as bugs, and added to the development team's backlog.
+More often than not, these tickets were confirmed as bugs, and placed in the development team's backlog.
 
 Usually, I'd be busy helping other customers, and sometimes the same issue would come up for another customer, and I'd locate the existing ticket, and see that nothing had changed on it since it was logged. Our process was to add a note that it was reported again, this time by customer [Company name]. This served to "remind" the development team that this bug was still reproducible, and to suggest that effort be provided to fix it.
 
